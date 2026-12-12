@@ -19,7 +19,6 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 $(call inherit-product-if-exists, vendor/MiuiCamera/config.mk)
 
 #$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
-LUNARIS_BUILD_TYPE := UNOFFICIAL
 SURFACE_FLINGER_BOOST := true
 TARGET_ENABLE_BLUR := true
 TARGET_USE_MAPS := true
@@ -27,7 +26,7 @@ TARGET_USE_FILES := true
 TARGET_BOOT_ANIMATION_RES := 1080
 
 #GMS
-WITH_GMS := false
+WITH_GMS := true
 
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := lineage_violet
